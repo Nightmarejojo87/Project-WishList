@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291040868004",
+    "project_id": "wishlist-b39d9",
+    "storage_bucket": "wishlist-b39d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291040868004:android:d22653fd5f5469a1af1831",
+        "android_client_info": {
+          "package_name": "com.example.wishlistproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWXFBMb5CtD181gAY6vzg485gYqrkSc94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
